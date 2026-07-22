@@ -10,7 +10,7 @@
     <title><?= isset($title) ? esc($title) : 'Sistem Kependudukan' ?></title>
 
     <!-- Bootstrap -->
-    <link href="<?= base_url('sb-admin-2/vendor/bootstrap/css/bootstrap.min.css') ?>" rel="stylesheet">
+    <link href="<?= base_url('sb-admin-2/vendor/bootstrap/scss/bootstrap.min.css') ?>" rel="stylesheet">
 
     <!-- Font Awesome -->
     <link href="<?= base_url('sb-admin-2/vendor/fontawesome-free/css/all.min.css') ?>" rel="stylesheet">
@@ -65,7 +65,7 @@
             </a>
         </li>
                 <li class="nav-item">
-            <a class="nav-link" href="<?= site_url('User') ?>">
+            <a class="nav-link" href="<?= site_url('user') ?>">
                 <i class="fas fa-users"></i>
                 <span>Data User</span>
             </a>
