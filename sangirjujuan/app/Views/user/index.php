@@ -1,5 +1,5 @@
 <?php
-/** @var array $rekap */
+/** @var array $user */
 ?>
 
 <?= $this->extend('layouts/main') ?>
@@ -59,9 +59,9 @@
                         $no = 1;
                         ?>
 
-                        <?php if (!empty($rekap)) : ?>
+                        <?php if (!empty($user)) : ?>
 
-                            <?php foreach ($rekap as $r) : ?>
+                            <?php foreach ($user as $us) : ?>
 
                                 <tr>
 
@@ -70,37 +70,37 @@
                                     </td>
 
                                     <td>
-                                        <?= esc($r['id_nagari']) ?>
+                                        <?= esc($us['id_nagari']) ?>
                                     </td>
 
                                     <td>
-                                        <?= esc($r['nama_lengkap']) ?>
+                                        <?= esc($us['nama_lengkap']) ?>
                                     </td>
 
                                     <td>
-                                        <?= esc($r['username']) ?>
+                                        <?= esc($us['username']) ?>
                                     </td>
 
                                     <td>
-                                        <?= esc($r['password']) ?>
+                                        <?= esc($us['password']) ?>
                                     </td>
 
                                     <td>
-                                        <?= esc($r['role']) ?>
+                                        <?= esc($us['role']) ?>
                                     </td>
 
                                     <td>
-                                        <?= esc($r['status']) ?>
+                                        <?= esc($us['status']) ?>
                                     </td>
 
                                     <td class="text-center">
 
                                         <?php
                                         if (
-                                            !empty($r['login_terakhir']) &&
+                                            !empty($us['login_terakhir']) &&
                                             $r['login_terakhir'] != '0000-00-00 00:00:00'
                                         ) {
-                                            echo date('d-m-Y H:i:s', strtotime($r['login_terakhir']));
+                                            echo date('d-m-Y H:i:s', strtotime($us['login_terakhir']));
                                         } else {
                                             echo '-';
                                         }
@@ -110,7 +110,7 @@
 
                                     <td class="text-center">
 
-                                        <a href="<?= site_url('user/edit/' . $r['id_rekap']) ?>"
+                                        <a href="<?= site_url('user/edit/' . $us['id_user']) ?>"
                                             class="btn btn-warning btn-sm"
                                             title="Edit">
 
@@ -118,7 +118,7 @@
 
                                         </a>
 
-                                        <a href="<?= site_url('user/delete/' . $r['id_rekap']) ?>"
+                                        <a href="<?= site_url('user/delete/' . $us['id_user']) ?>"
                                             class="btn btn-danger btn-sm"
                                             onclick="return confirm('Yakin ingin menghapus data?')"
                                             title="Hapus">
