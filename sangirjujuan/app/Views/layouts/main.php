@@ -65,7 +65,7 @@
             </a>
         </li>
                 <li class="nav-item">
-            <a class="nav-link" href="<?= site_url('User') ?>">
+            <a class="nav-link" href="<?= site_url('user') ?>">
                 <i class="fas fa-users"></i>
                 <span>Data User</span>
             </a>
