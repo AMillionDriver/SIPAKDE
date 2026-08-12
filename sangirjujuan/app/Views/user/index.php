@@ -98,7 +98,7 @@
                                         <?php
                                         if (
                                             !empty($us['login_terakhir']) &&
-                                            $r['login_terakhir'] != '0000-00-00 00:00:00'
+                                            $us['login_terakhir'] != '0000-00-00 00:00:00'
                                         ) {
                                             echo date('d-m-Y H:i:s', strtotime($us['login_terakhir']));
                                         } else {
